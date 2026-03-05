@@ -21,9 +21,25 @@ if (isDay) {
   document.body.style.background = "black";
 }
 
-const isOnline = false;
+const isOnline = true;
 if (!isOnline) {
   alert(
     `Ваше повідомлення буде відправлено при під'єднанні до мережі Інтернет`,
   );
+}
+
+let sum = Number(prompt(`Введіть суму вашого замовлення`));
+let discount = 0;
+if (sum > 500 && sum < 800) {
+  discount = 0.03;
+  console.log(
+    `Ви отримали знижку 3% на ваше замовлення! Сума замовлення зі знижкою: ${sum - sum * discount} грн.`,
+  );
+} else if (sum >= 800) {
+  discount = 0.05;
+  console.log(
+    `Ви отримали знижку 5% на ваше замовлення! Сума замовлення зі знижкою: ${sum - sum * discount} грн.`,
+  );
+} else if (sum < 500) {
+  console.log(`На ваше замовлення не діє знижка!`);
 }
