@@ -20,3 +20,10 @@ if (isDay) {
 } else {
   document.body.style.background = "black";
 }
+
+const isOnline = false;
+if (!isOnline) {
+  alert(
+    `Ваше повідомлення буде відправлено при під'єднанні до мережі Інтернет`,
+  );
+}
